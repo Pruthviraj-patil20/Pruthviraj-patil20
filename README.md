@@ -1,9 +1,12 @@
-
 <div align="center">
 
 <img width="100%" src="./WhatsApp%20GIF%202026-12-27%20at%2000.57.26.gif" alt="Pruthviraj Patil - Animated Developer Terminal">
 
-<h3>React Developer &nbsp; · &nbsp; Open Source Contributor &nbsp; · &nbsp; B.Tech CSE</h3>
+
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2400&pause=900&color=22D3EE&center=true&vCenter=true&width=650&lines=React+Developer;Open+Source+Contributor;Building+real-world+web+applications;Learning.+Building.+Contributing." alt="React Developer, Open Source Contributor, Building real-world applications">
+</a>
 
 <p>
   <a href="https://github.com/Pruthviraj-patil20/Personal-Portfolio"><img src="https://img.shields.io/badge/PORTFOLIO-4F46E5?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio"></a>
@@ -49,7 +52,7 @@ const pruthviraj = {
 <img src="https://skillicons.dev/icons?i=html,css,react,vite&theme=dark" alt="HTML, CSS, React, Vite">
 
 <h4>Backend & Databases</h4>
-<img src="https://skillicons.dev/icons?i=nodejs,express,sqlite&theme=dark" alt="Node.js, Express, SQLite">
+<img src="https://skillicons.dev/icons?i=nodejs,express,sqlite,mongodb&theme=dark" alt="Node.js, Express, SQLite, MongoDB">
 
 <h4>Developer Tools</h4>
 <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub, VS Code">
@@ -137,15 +140,19 @@ Built a React-based interactive challenge that helps users identify misleading d
 ## 05 / GitHub Intelligence
 
 <div align="center">
-<a href="https://github.com/Pruthviraj-patil20"><img width="76%" src="https://streak-stats.demolab.com?user=Pruthviraj-patil20&theme=transparent&hide_border=true&ring=22D3EE&fire=A78BFA&currStreakLabel=22D3EE&sideNums=64748B&currStreakNum=22D3EE&sideLabels=64748B&dates=64748B" alt="GitHub contribution streak"></a>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Pruthviraj-patil20&show_icons=true&theme=transparent&title_color=22D3EE&icon_color=A78BFA&text_color=64748B&hide_border=true" alt="GitHub statistics">
+<img width="49%" src="https://streak-stats.demolab.com?user=Pruthviraj-patil20&theme=transparent&hide_border=true&ring=22D3EE&fire=A78BFA&currStreakLabel=22D3EE&sideNums=64748B&currStreakNum=22D3EE&sideLabels=64748B&dates=64748B" alt="GitHub contribution streak">
+<br>
+<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pruthviraj-patil20&layout=compact&theme=transparent&hide_border=true&title_color=22D3EE&text_color=64748B" alt="Most used repository languages">
 </div>
 
-<p align="center">
-<a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3APruthviraj-patil20&type=pullrequests"><img src="https://img.shields.io/badge/200%2B-MERGED%20PRS-238636?style=for-the-badge&logo=github" alt="200+ merged pull requests"></a>
-<a href="https://github.com/Pruthviraj-patil20?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-EXPLORE-2563EB?style=for-the-badge&logo=github" alt="Explore projects"></a>
-</p>
+### Contribution Activity
 
-<p align="center"><a href="https://github.com/Pruthviraj-patil20">View my complete contribution history</a></p>
+<div align="center">
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Pruthviraj-patil20&bg_color=0F172A&color=CBD5E1&line=22D3EE&point=A78BFA&area=true&hide_border=true" alt="GitHub contribution activity graph">
+</div>
+
+<p align="center"><a href="https://github.com/Pruthviraj-patil20">View my GitHub contribution history</a></p>
 
 ---
 
@@ -175,6 +182,6 @@ Built a React-based interactive challenge that helps users identify misleading d
 
 **Make every commit count.**
 
-<p>◈ &nbsp; <b>PRUTHVIRAJ PATIL</b> &nbsp; ◈</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=115&section=footer&color=0:0F172A,50:4338CA,100:06B6D4&animation=fadeIn" alt="Decorative gradient footer">
 
 </div>
