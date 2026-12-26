@@ -1,6 +1,7 @@
+
 <div align="center">
 
-<img width="100%" src="./profile-banner.gif" alt="Pruthviraj Patil — animated developer terminal">
+<img width="100%" src="./WhatsApp%20GIF%202026-12-27%20at%2000.57.26.gif" alt="Pruthviraj Patil - Animated Developer Terminal">
 
 <h3>React Developer &nbsp; · &nbsp; Open Source Contributor &nbsp; · &nbsp; B.Tech CSE</h3>
 
