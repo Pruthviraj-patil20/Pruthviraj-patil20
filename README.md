@@ -125,7 +125,7 @@ const pruthviraj = {
 ## 04 / Open Source Impact
 
 <div align="center">
-<a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3APruthviraj-patil20&type=pullrequests"><img src="https://img.shields.io/badge/200%2B-PUBLIC%20MERGED%20PULL%20REQUESTS-238636?style=for-the-badge&logo=git&logoColor=white" alt="200+ public merged PRs"></a>
+<a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3APruthviraj-patil20&type=pullrequests"><img src="https://img.shields.io/badge/200%2B-PUBLIC%20MERGED%20PULL%20REQUESTS-238636?style=for-the-badge&logo=git&logoColor=white" alt="400+ public merged PRs"></a>
 </div>
 
 ### Featured Contribution: Civic Help Setu
